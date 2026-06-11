@@ -1,0 +1,6 @@
+{
+  "name": "GEM Coaching Institute",
+  "description": "A high-performance coaching website for JEE, NEET, Foundation, and Olympiad programs. Complete with admissions, results portal, test series store, chatbot, and admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

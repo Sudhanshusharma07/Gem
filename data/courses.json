@@ -1,0 +1,80 @@
+[
+  {
+    "id": "course-jee-pinnacle",
+    "name": "JEE Pinnacle Program (Main + Advanced)",
+    "category": "JEE",
+    "duration": "2 Years (Class XI & XII)",
+    "description": "Our flagship classroom program containing rigorous physical lectures, comprehensive study modules, and intensive all-India mock tests tailored for targeting IIT admissions.",
+    "price": 12000,
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Mathematics"
+    ],
+    "features": [
+      "300+ lecturing hours",
+      "Personal Mentorship",
+      "All-India National Test Series",
+      "Daily Doubt Clearing Panels"
+    ]
+  },
+  {
+    "id": "course-neet-prime",
+    "name": "NEET Prime Medical Achiever Batch",
+    "category": "NEET",
+    "duration": "1 Year (Repeater/Dropper & Class XII)",
+    "description": "Highly acclaimed course featuring immersive diagrams, deep conceptual chemistry drills, and high-frequency biology question pools mapping precisely to the NCERT guidelines.",
+    "price": 11000,
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Biology (Botany + Zoology)"
+    ],
+    "features": [
+      "High-yield NCERT mapped modules",
+      "OMR-based weekly simulation trials",
+      "Weekly analysis dashboards",
+      "Anatomy visualizations"
+    ]
+  },
+  {
+    "id": "course-foundation-genesis",
+    "name": "Genesis Foundation Program (Class IX & X)",
+    "category": "Foundation",
+    "duration": "2 Years Board + Olympiad Prep",
+    "description": "Fosters analytical curiosity and strengthens base concepts in mathematics and science, building an early strategic edge for NTSE, JSTSE, and future national exams.",
+    "price": 7500,
+    "subjects": [
+      "Mathematics",
+      "Science (Phy/Chem/Bio)",
+      "Social Sciences",
+      "Mental Ability"
+    ],
+    "features": [
+      "Board exam absolute mastery",
+      "Olympiad specialization streams",
+      "Logical reasoning development",
+      "Stress-free positive learning model"
+    ]
+  },
+  {
+    "id": "course-online-hybrid",
+    "name": "GEM Live National Hybrid Crash Course",
+    "category": "Online",
+    "duration": "3 Months Final Lap Boost",
+    "description": "Interactive high-definition livestreamed concept lectures combined with active real-time doubt solving chat and digital books for remote smart study before final admissions.",
+    "price": 3500,
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "Biology"
+    ],
+    "features": [
+      "Daily interactive sessions",
+      "24/7 digital chat solver access",
+      "Recorded replays with speed control",
+      "Chapter-wise digital testing banks"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "notif-1",
+    "date": "2026-06-08",
+    "text": "GEM Scholarship Admission Test (G-SAT) registrations are now officially open for next season batches! Earn up to 90% waiver.",
+    "type": "General",
+    "important": true
+  },
+  {
+    "id": "notif-2",
+    "date": "2026-06-05",
+    "text": "Exclusive NEET UG Mock Test-12 answer keys and detailed conceptual video explanations uploaded to student portal.",
+    "type": "Exam",
+    "important": false
+  },
+  {
+    "id": "notif-3",
+    "date": "2026-06-02",
+    "text": "Important announcement: JEE Advanced pinnacle physical batches schedule rearranged for next Monday. Check your batch codes.",
+    "type": "Batch",
+    "important": true
+  },
+  {
+    "id": "notif-4",
+    "date": "2026-05-30",
+    "text": "Hearty congratulations to GEM students on topping international science Olympiads this month! We continue the golden run.",
+    "type": "Result",
+    "important": false
+  }
+]

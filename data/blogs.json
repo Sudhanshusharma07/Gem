@@ -1,0 +1,30 @@
+[
+  {
+    "id": "b-1",
+    "title": "Top Physics Strategies to Conquer JEE Advanced: Time Allocation & Smart Drills",
+    "excerpt": "Deeply master JEE Advanced Mechanics and Electrodynamics. Learn how analyzing errors on mock-tests can double your core performance score.",
+    "content": "JEE Advanced demands much more than basic speed; it evaluates the depth of logic and your understanding of core physical principles. Many candidates try to memorize complex patterns instead of standard derivations. \n\n### 1. Shift Your Study Priority to Concepts\nThe absolute core of JEE Advanced consists of:\n- **Rotational Dynamics**: Work with Torque equations, Angular Momentum conservation, and Combined Translation-Rotation.\n- **Electrodynamics**: Maximize Gauss's Law, Faraday's Induction, and AC transients.\n- **Thermodynamics & Waves**: High-yield sections with fewer variables.\n\n### 2. Implement the \"Mistake Log\" Protocol\nKeep a strict error journal. Whenever you answer a mock-question incorrectly:\n1. Copy the exact question.\n2. Note the core conceptual trap (e.g., \"forgot to account for ground friction limit\").\n3. Solve it again from completely empty scratch paper 48-hours later to reinforce memory.\n\nThis simple routine separates AIR-level rankers from general qualifiers. Focus on conceptual clarity, stay calm, and practice daily.",
+    "author": "Dr. Vivek Swaim (Senior Physics HOD)",
+    "date": "2026-06-07",
+    "tags": [
+      "JEE Prep",
+      "Physics",
+      "IIT Secret"
+    ],
+    "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "b-2",
+    "title": "How to Master Organic Chemistry Reaction Networks for NEET 2026",
+    "excerpt": "An elite breakdown of name reactions, catalyst rules, and memorization tips to convert tricky synthesis questions into fast free marks.",
+    "content": "Organic chemistry represents a massive portion of NEET. While it looks overwhelming at first glance with hundreds of catalysts, a structural roadmap makes compiling reactions systematic.\n\n### 1. The Core Backbone: Name Reactions\nCreate a master chart of the classical Name Reactions:\n- **Aldol Condensation & Cannizzaro**: High conceptual traps regarding alpha-hydrogen presence.\n- **Williamson Ether Synthesis**: Watch for SN2 steric constraints.\n- **Hoffmann Bromamide Degradation**: Amine conversions with carbon-chain step downs.\n\n### 2. Visualize with Dynamic Chain Roadmaps\nInstead of reading reactions linearly, design a sequence map:\nStart with an Alkane, convert it to an Alkynehide, synthesize an Alcohol, oxidize it to an Aldehyde, and ultimately react it to yield a Carboxylic Acid.\n\nOnce you have drawn these roadmaps, your brain will recognize patterns in NEET immediately. Good luck with your medical prep!",
+    "author": "Prof. S. R. Chhatwal (Organic Chemistry Head)",
+    "date": "2026-06-04",
+    "tags": [
+      "NEET Prep",
+      "Chemistry",
+      "NCERT Boost"
+    ],
+    "image": "https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?w=800&auto=format&fit=crop&q=80"
+  }
+]

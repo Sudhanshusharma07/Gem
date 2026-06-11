@@ -1,0 +1,29 @@
+[
+  {
+    "id": "t-1",
+    "name": "Kabir Mehta",
+    "score": "AIR 4",
+    "exam": "JEE Advanced 2025",
+    "year": "2025",
+    "testimonial": "Joining Gem Classes transformed my systematic approach. The mentors focused heavily on basic core physics concepts which simplified extremely complex advance-level questions. The constant analysis of my mistakes helped me top JEE.",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "t-2",
+    "name": "Aarav Singhal",
+    "score": "AIR 12",
+    "exam": "NEET UG 2025",
+    "year": "2025",
+    "testimonial": "The weekly bio mock tests at GEM aligned exactly with NCERT. Biology faculties mentored me on key mistakes and our Chemistry teachers taught short formulas that saved maximum time in the final competitive exam.",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "t-3",
+    "name": "Meera Iyer",
+    "score": "99.99 Percentile",
+    "exam": "JEE Main 2025",
+    "year": "2025",
+    "testimonial": "I cannot thank the teachers enough! The online portal allowed me to analyze my time-distribution per subject. The customized Olympiad sheets built standard logical reasoning which helped me achieve 99.99 percentile.",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&auto=format&fit=crop&q=80"
+  }
+]

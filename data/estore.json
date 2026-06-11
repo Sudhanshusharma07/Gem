@@ -1,0 +1,44 @@
+[
+  {
+    "id": "item-1",
+    "title": "GEM JEE Mains + Advanced Comprehensive Physics Series (Set of 6 Books)",
+    "description": "Expertly written volumes with graded problems (Level-1, Level-2, Level-3), descriptive theories, and 20 years past questions with micro-hints.",
+    "category": "book",
+    "price": 1899,
+    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.9,
+    "features": [
+      "6 complete modules",
+      "Covers Mechanics to Modern Physics",
+      "High-Yield Formula Handbooks included"
+    ]
+  },
+  {
+    "id": "item-2",
+    "title": "All-India Medical NEET Mock Assessment Test Series (30 Full-Length Papers)",
+    "description": "Printed test papers set designed strictly on National exam OMR standards with deep NCERT coverage and self-rating analytics reports.",
+    "category": "test-series",
+    "price": 2499,
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.8,
+    "features": [
+      "30 Full-length mock papers",
+      "OMR sheets included",
+      "Complete video breakdown access"
+    ]
+  },
+  {
+    "id": "item-3",
+    "title": "GEM Strategic Organic Chemistry Handbooks & Reaction Maps",
+    "description": "Ultra-portable pocket revision guides illustrating catalyst networks, stereochemical guidelines, and crucial naming reaction flowcharts.",
+    "category": "notes",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=600&auto=format&fit=crop&q=80",
+    "rating": 4.7,
+    "features": [
+      "Pocket size portability",
+      "Water-resistant synthesis tree maps",
+      "Quick memory Mnemonics and traps"
+    ]
+  }
+]
